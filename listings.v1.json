@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T06:13:19Z",
+  "updatedAt": "2026-12-03T06:28:29Z",
   "exchangeRate": {
     "source": "ЦБ РФ",
-    "date": "2026-12-02",
-    "rubPerCny": 12.4195
+    "date": "2026-12-03",
+    "rubPerCny": 12.4308
   },
   "listings": [
     {
@@ -19,7 +19,7 @@
       "lastSeenAt": "2026-11-27T05:18:35Z",
       "selection": "main",
       "model": "Trotter",
-      "priceRub": 1092.92
+      "priceRub": 1093.91
     },
     {
       "id": "goofish:1100919237507",
@@ -33,7 +33,7 @@
       "lastSeenAt": "2026-11-27T05:18:35Z",
       "selection": "archive",
       "model": "Trotter",
-      "priceRub": 2136.15
+      "priceRub": 2138.1
     },
     {
       "id": "goofish:666778361133",
@@ -47,7 +47,7 @@
       "lastSeenAt": "2026-11-26T05:18:12Z",
       "selection": "main",
       "model": "Orb",
-      "priceRub": 745.17
+      "priceRub": 745.85
     },
     {
       "id": "goofish:1073020414096",
@@ -61,7 +61,7 @@
       "lastSeenAt": "2026-11-26T05:18:12Z",
       "selection": "main",
       "model": "японский винтаж",
-      "priceRub": 1204.69
+      "priceRub": 1205.79
     },
     {
       "id": "goofish:1100732609399",
@@ -73,7 +73,7 @@
       "category": "Сумки",
       "firstSeenAt": "2026-11-22T09:46:02Z",
       "lastSeenAt": "2026-11-23T05:26:25Z",
-      "priceRub": 1217.11
+      "priceRub": 1218.22
     },
     {
       "id": "goofish:1100580353181",
@@ -85,7 +85,7 @@
       "category": "Сумки",
       "firstSeenAt": "2026-11-22T09:46:02Z",
       "lastSeenAt": "2026-11-23T05:26:25Z",
-      "priceRub": 558.88
+      "priceRub": 559.39
     }
   ]
 }
