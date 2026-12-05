@@ -1,12 +1,68 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T05:21:55Z",
+  "updatedAt": "2026-12-05T05:12:23Z",
   "exchangeRate": {
     "source": "ЦБ РФ",
-    "date": "2026-12-04",
-    "rubPerCny": 12.4213
+    "date": "2026-12-05",
+    "rubPerCny": 12.4365
   },
   "listings": [
+    {
+      "id": "goofish:979999027693",
+      "title": "vintage腋下包手提包蓝紫花花y2k中古孤品 不包含挂饰  galliano高缇耶 欧洲品牌vintage if six was nine lgb LGB. kmrii. 14th addiction. gunda. catorce. wild heart.share spirit....",
+      "priceCny": 88.0,
+      "sourceUrl": "https://www.goofish.com/item?id=979999027693",
+      "imageUrl": "https://img.alicdn.com/bao/uploaded/i3/O1CN01TXgUhW1q9zEfNotQP_!!4611686018427385678-0-fleamarket.jpg",
+      "brand": "Jean Paul Gaultier",
+      "category": "Сумки",
+      "firstSeenAt": "2026-12-05T05:12:23Z",
+      "lastSeenAt": "2026-12-05T05:12:23Z",
+      "selection": "main",
+      "model": "Y2K",
+      "priceRub": 1094.41
+    },
+    {
+      "id": "goofish:841260981808",
+      "title": "海淘日牌中古法式复古玫瑰印花真丝绸缎面料抽绳双肩背包 很漂亮 成色很新 多种背法 中古古着vintage千禧辣妹海淘亚文化y2k涩谷辣妹/save the queen/stq/issey miyake/三宅一生/jpg高缇耶jean paul gaultier/lazy daisy/custo Ba...",
+      "priceCny": 71.1,
+      "sourceUrl": "https://www.goofish.com/item?id=841260981808",
+      "imageUrl": "https://img.alicdn.com/bao/uploaded/i3/O1CN01TZytzg2563z465MBE_!!0-fleamarket.jpg",
+      "brand": "Jean Paul Gaultier",
+      "category": "Сумки",
+      "firstSeenAt": "2026-12-05T05:12:23Z",
+      "lastSeenAt": "2026-12-05T05:12:23Z",
+      "selection": "main",
+      "model": "JPG",
+      "priceRub": 884.24
+    },
+    {
+      "id": "goofish:1106546616145",
+      "title": "复古大容量托特包亚文化千禧辣妹风y2k 设计感包包外贸囤货断舍离全新未用借：中古/ vintage / Archive / Y2K 千禧 / Save the queen / Jean Paul Gaultier 高缇耶 / Vivienne Tam 谭燕玉 / John Galliano 海盗爷 / Thierry Mugler / Cop Copine / Bleu Blanc Rouge / Vivienne Westwood 西太后 / lssey Miyake 三宅",
+      "priceCny": 49.0,
+      "sourceUrl": "https://www.goofish.com/item?id=1106546616145",
+      "imageUrl": "https://img.alicdn.com/bao/uploaded/i1/114409023/O1CN01pg8E7gkSpRH2Ronm_!!4611686018427387455-0-xy_item.jpg",
+      "brand": "Jean Paul Gaultier",
+      "category": "Сумки",
+      "firstSeenAt": "2026-12-05T05:12:23Z",
+      "lastSeenAt": "2026-12-05T05:12:23Z",
+      "selection": "main",
+      "model": "Y2K",
+      "priceRub": 609.39
+    },
+    {
+      "id": "goofish:1070657566754",
+      "title": "【现货中古】 y2k单肩斜挎手提包 标价出可直拍 全新现货 非质量问题默认不退不换      tag致歉： UNIF 西太后 JPG高缇耶 三宅一生 谭燕玉 浪漫士多 血液供给 日落公园 漏電男友 灵光商店 霹雳辣妹 蒸汽车间 边缘浪潮 太翘了 发电站...",
+      "priceCny": 80.0,
+      "sourceUrl": "https://www.goofish.com/item?id=1070657566754",
+      "imageUrl": "https://img.alicdn.com/bao/uploaded/i1/2214048847187/O1CN01B6UMXo22xhgKPaIqh_!!4611686018427385171-0-xy_item.jpg",
+      "brand": "Jean Paul Gaultier",
+      "category": "Сумки",
+      "firstSeenAt": "2026-12-05T05:12:23Z",
+      "lastSeenAt": "2026-12-05T05:12:23Z",
+      "selection": "main",
+      "model": "JPG",
+      "priceRub": 994.92
+    },
     {
       "id": "goofish:1103247544732",
       "title": "Dior老花马鞍包，小号，牛仔蓝刺绣帆布，金色CD五金，单肩 斜挎都可以烫金还很清楚，五金有轻微划痕，整体保存很好，家里包包太多闲置出，喜欢直接拍，细节私聊～ 不退不换，一个很真的jia bao",
@@ -19,7 +75,7 @@
       "lastSeenAt": "2026-11-27T05:18:35Z",
       "selection": "main",
       "model": "Trotter",
-      "priceRub": 1093.07
+      "priceRub": 1094.41
     },
     {
       "id": "goofish:1100919237507",
@@ -33,7 +89,7 @@
       "lastSeenAt": "2026-11-27T05:18:35Z",
       "selection": "archive",
       "model": "Trotter",
-      "priceRub": 2136.46
+      "priceRub": 2139.08
     },
     {
       "id": "goofish:666778361133",
@@ -47,7 +103,7 @@
       "lastSeenAt": "2026-11-26T05:18:12Z",
       "selection": "main",
       "model": "Orb",
-      "priceRub": 745.28
+      "priceRub": 746.19
     },
     {
       "id": "goofish:1073020414096",
@@ -61,7 +117,7 @@
       "lastSeenAt": "2026-11-26T05:18:12Z",
       "selection": "main",
       "model": "японский винтаж",
-      "priceRub": 1204.87
+      "priceRub": 1206.34
     },
     {
       "id": "goofish:1100732609399",
@@ -73,7 +129,7 @@
       "category": "Сумки",
       "firstSeenAt": "2026-11-22T09:46:02Z",
       "lastSeenAt": "2026-11-23T05:26:25Z",
-      "priceRub": 1217.29
+      "priceRub": 1218.78
     },
     {
       "id": "goofish:1100580353181",
@@ -85,7 +141,7 @@
       "category": "Сумки",
       "firstSeenAt": "2026-11-22T09:46:02Z",
       "lastSeenAt": "2026-11-23T05:26:25Z",
-      "priceRub": 558.96
+      "priceRub": 559.64
     }
   ]
 }
