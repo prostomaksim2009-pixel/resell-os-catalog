@@ -1,12 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T05:12:23Z",
+  "updatedAt": "2026-12-06T05:12:16Z",
   "exchangeRate": {
     "source": "ЦБ РФ",
     "date": "2026-12-05",
     "rubPerCny": 12.4365
   },
   "listings": [
+    {
+      "id": "goofish:1106896616256",
+      "title": "积分换的香奈儿Chanel黑色毛巾包，中古链条包，经典双C漆 皮logo，黑金皮穿链，单肩斜挎都合适。毛巾布材质手感软糯，内里缎面衬布，带一个拉链内袋，手机、粉饼、钥匙、口红这些日常小物都装得下，通勤逛街够用包邮，支持自提喜欢直接拍，细节私聊",
+      "priceCny": 95.0,
+      "sourceUrl": "https://www.goofish.com/item?id=1106896616256",
+      "imageUrl": "https://img.alicdn.com/bao/uploaded/i4/2798202163/O1CN01e4s6PQaC0EK2e9cd_!!4611686018427383091-0-xy_item.jpg",
+      "brand": "Chanel",
+      "category": "Сумки",
+      "firstSeenAt": "2026-12-06T05:12:16Z",
+      "lastSeenAt": "2026-12-06T05:12:16Z",
+      "selection": "main",
+      "model": null,
+      "priceRub": 1181.47
+    },
     {
       "id": "goofish:979999027693",
       "title": "vintage腋下包手提包蓝紫花花y2k中古孤品 不包含挂饰  galliano高缇耶 欧洲品牌vintage if six was nine lgb LGB. kmrii. 14th addiction. gunda. catorce. wild heart.share spirit....",
